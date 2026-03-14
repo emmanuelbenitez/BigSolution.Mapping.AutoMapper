@@ -21,7 +21,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="AutoMapper" Version="12.0.0" />
+    <PackageReference Include="AutoMapper" Version="16.1.1" />
     <PackageReference Include="BigSolution.Infra.Mapping" Version="1.0.1-preview.210626.0" />
     <PackageReference Include="BigSolution.Infra.Validation" Version="2.0.0-preview.210201.0" />
     <PackageReference Include="Microsoft.CodeAnalysis.NetAnalyzers" Version="6.0.0">
